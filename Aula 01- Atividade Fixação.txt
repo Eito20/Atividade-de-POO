@@ -1,0 +1,79 @@
+package com.mycompany.aula2;
+
+import java.util.Scanner;
+
+public class Aula2 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner (System.in);
+
+        //Questão 1
+        float nota1;
+        float nota2;
+        float nota3;
+        
+        System.out.println("Iremos calcular a media das sua 3 notas nesse semestre");
+        System.out.println("Digite a sua primeira nota");
+        nota1 = scanner.nextFloat();
+        
+        System.out.println("Digite a sua segunda nota");
+        nota2 = scanner.nextFloat();
+        
+        System.out.println("Digite a sua terceira nota");
+        nota3 = scanner.nextFloat();
+        
+        float soma = (nota1 + nota2 + nota3);
+        float media = (soma / 3);
+        
+        System.out.println("A media da suas notas é: " + media);
+        
+        //Questão 2
+        float celsius;
+        
+        System.out.println("Iremos tranforma a temperatura em Celsius para Fahrenheit");
+        System.out.println("Digite a temperatura desejada");
+        celsius = scanner.nextFloat();
+        
+        float fahrenheit = (celsius * (float) 1.8 + 32);
+        
+        System.out.println("A temperatura em Fahrenheit é:" + fahrenheit);
+        
+        //Questão 3
+        String nome;
+        String sobrenome;
+        
+        System.out.println("Iremos escrever o seu nome completo");
+        System.out.println("Digite o seu nome");
+        nome = scanner.next();
+        
+        System.out.println("Digite o seu sobrenome");
+        sobrenome = scanner.next();
+        
+        System.out.println(nome + " " + sobrenome);
+        
+        //Questão 4
+        String frase;
+        int num_caracteris;
+        
+        System.out.println("Iremos mostrar o numero de caracteris de uma frase");
+        frase = scanner.next();
+        
+        num_caracteris = frase.length();
+        
+        System.out.println("A frase possui: " + num_caracteris);
+        
+        //Questão 5
+        float raio;
+        
+        System.out.println("Iremos calcular a area de um círculo");
+        System.out.println("Digite o raio do circulo");
+        raio = scanner.nextInt();
+        
+        float raio2 = (raio * raio);
+        
+        double area = ((double) 3.14159 * raio2);
+        
+        System.out.println("A area do circulo é de: " + area);
+        
+        scanner.close();
+    }
+}
